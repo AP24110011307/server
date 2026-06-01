@@ -12,8 +12,8 @@ const char *response =
     "Content-Type: text/html\r\n"
     "Connection: close\r\n"
     "\r\n"
-    "<!DOCTYPE html><html><head><title>Hello</title></head>"
-    "<body><h1>Hello from C!</h1></body></html>";
+    "<!DOCTYPE html><html><head><title>Hello, World!</title></head>"
+    "<body><h1>Hello, World!</h1></body></html>";
 
 int main() {
     int server_fd, client_fd;
